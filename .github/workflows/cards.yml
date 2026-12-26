@@ -71,3 +71,7 @@ jobs:
           if git diff --cached --quiet; then echo "profile unchanged"; exit 0; fi
           git commit -m "Refresh profile cards $(date -u +%F)"
           git push
+
+      - name: Fail when a source has gone quiet
+        working-directory: src
+        run: python scripts/check_fresh.py
