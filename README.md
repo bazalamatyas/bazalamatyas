@@ -1,5 +1,16 @@
 <a href="https://github.com/bazalamatyas"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/hero.svg"><img alt="Matyáš Bazala, fullstack developer in Ostrava, Czechia. I build production backends, web apps and websites with Python and FastAPI on the server, TypeScript and React in the browser." src="cards/light/hero.svg" width="100%"></picture></a>
 
+### Claude Code
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/usage.svg"><img alt="My Claude Code usage, added up across my laptop and two servers: tokens, sessions, active days, most active day and favorite model for all time, the last 30 days and the last 7 days, and a bar of tokens for each of the last 30 days." src="cards/light/usage.svg" width="100%"></picture>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/usage-calendar.svg"><img alt="Calendar of my Claude Code usage, one square per day, shaded by the tokens used, with my current daily streak." src="cards/light/usage-calendar.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/usage-models.svg"><img alt="Which Claude models I use, as a share of all tokens." src="cards/light/usage-models.svg" width="49%"></picture>
+</p>
+
+### In numbers
+
 <p align="center">
 <a href="https://github.com/bazalamatyas?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/tile-build.svg"><img alt="Build: my repositories, in Python, TypeScript, FastAPI and React. APIs, workers, extensions and dashboards." src="cards/light/tile-build.svg" width="32.5%"></picture></a>
 <a href="#user-content-activity"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/tile-ship.svg"><img alt="Ship: contributions in the last 12 months, almost all in private repositories." src="cards/light/tile-ship.svg" width="32.5%"></picture></a>
